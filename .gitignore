@@ -1,0 +1,11 @@
+node_modules/
+tmp/
+dist/
+release/
+~/
+.DS_Store
+*.log
+
+# MiniCode local artifacts
+.mini-code/settings.local.json
+.mini-code/sessions/
